@@ -1,0 +1,19 @@
+//typscript :-superset of of javascript ,ts never complies, only js complies,
+// javascript ko static type perform krvane ke liye,quki dynamic logtrem sportiv nhi he,
+//sorceCode-->lexer (create tokens of code)--> parser(create ast tree)--->binder(lexer+prser ko use krke ek krke code ko string me create krta he) --->cheker(type check) --->transformer (code ko compatibale bnata he (old and new code))--->js
+
+//installation
+//npm init -y
+//npm i -D typscript
+//npx tsc --init //config file
+//npm i tsx -D
+//npm i nodemon
+
+//pakeage.json
+ script {
+     "dev": "nodemon  --exec tsx app.ts"
+}
+
+//config file
+"module": "commonjs",
+"target": "es2025",
