@@ -1,5 +1,5 @@
 //typscript :-superset of of javascript ,ts never complies, only js complies,
-// javascript ko static type perform krvane ke liye,quki dynamic logtrem sportiv nhi he,
+// javascript ko static type perform krvane ke liye,quki dynamic logtrem sportive nhi he,
 //sorceCode-->lexer (create tokens of code)--> parser(create ast tree)--->binder(lexer+prser ko use krke ek krke code ko string me create krta he) --->cheker(type check) --->transformer (code ko compatibale bnata he (old and new code))--->js
 
 //installation
